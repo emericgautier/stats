@@ -1,5 +1,5 @@
 {
-"enregistre": 1795895615.6493878,
+"enregistre": 1795906495.855451,
 "ventes": {
 "10067905752": {
 "couleur": "Kaki",
@@ -8570,25 +8570,6 @@
 "url": "https://www.vinted.fr/items/10949583264-doudoune-arket",
 "vendu": 1795509697.6311595
 },
-"10949666879": {
-"couleur": "Vert foncé",
-"delai_h": 0.27,
-"etat": "Très bon état",
-"id": "10949666879",
-"likes": 7,
-"marque": "Sézane",
-"median": 70.0,
-"ph": "10949666879.jpg",
-"photo_url": "https://images1.vinted.net/t/05_0124b_rChSLVBzEAW1LQzZcJo29hVF/310x430/e0da0994.webp?s=8262948a141bd99493e43d3507c33f43696c1e32",
-"prix": 95.59,
-"publie": 1795509697.6311595,
-"recherche": "Sézane",
-"semaine": "2026-48",
-"taille": "XS",
-"titre": "Gabardina Clyde de Sézane / Verde oscuro",
-"url": "https://www.vinted.fr/items/10949666879-gabardina-clyde-de-sezane-verde-oscuro",
-"vendu": 1795510678.5162518
-},
 "10949792154": {
 "couleur": "Vert foncé",
 "delai_h": 0.28,
@@ -8987,25 +8968,6 @@
 "titre": "Arket puffer",
 "url": "https://www.vinted.fr/items/10962883327-arket-puffer",
 "vendu": 1795599436.4037037
-},
-"10964022440": {
-"couleur": "Marron",
-"delai_h": 0.27,
-"etat": "Très bon état",
-"id": "10964022440",
-"likes": 2,
-"marque": "Vintage Dressing",
-"median": 80.0,
-"ph": "10964022440.jpg",
-"photo_url": "https://images1.vinted.net/t/06_002e7_ArnAepiAYMQqFGLy2zRJyMGg/310x430/93205323.webp?s=72da194223af685a8e115f3f12510646173c9857",
-"prix": 350.0,
-"publie": 1795604492.3129976,
-"recherche": "Découverte manteaux femme",
-"semaine": "2026-48",
-"taille": "M",
-"titre": "Pelliccia martora",
-"url": "https://www.vinted.fr/items/10964022440-pelliccia-martora",
-"vendu": 1795605448.6586118
 },
 "10964099649": {
 "couleur": "Marine",
@@ -10089,6 +10051,44 @@
 "titre": "Manteau pour l’hiver bash, Marque: Ba&sh, État: Très bon état, Taille: XS, 250.00 €, 263.20 €",
 "url": "https://www.vinted.fr/items/11006702073-manteau-pour-lhiver-bash",
 "vendu": 1795893667.6865141
+},
+"11008228585": {
+"couleur": "Crème, Blanc",
+"delai_h": 0.27,
+"etat": "Très bon état",
+"id": "11008228585",
+"likes": 2,
+"marque": "Brunello Cucinelli",
+"median": 80.0,
+"ph": "11008228585.jpg",
+"photo_url": "https://images1.vinted.net/t/06_00fdd_rFGmturDAcwAVCFviNVFCP14/310x430/8c1948cd.webp?s=f2ae186a043a205b4267e219c6f8c4a79c369f2c",
+"prix": 500.0,
+"publie": 1795899573.7751148,
+"recherche": "Découverte manteaux femme",
+"semaine": "2026-48",
+"taille": "L",
+"titre": "Vintage Brunello Cucinelli Trench Style Jacket Beige Hook Cuffs Button Closure Made in Italy Luxury, Marque: Brunello Cucinelli, État: Très bon état, Taille: L, 500.00 €, 525.70 €",
+"url": "https://www.vinted.fr/items/11008228585-vintage-brunello-cucinelli-trench-style-jacket-beige-hook-cuffs-button-closure-made-in-italy-luxury",
+"vendu": 1795900562.1832926
+},
+"11008320986": {
+"couleur": "Marron",
+"delai_h": 0.27,
+"etat": "Très bon état",
+"id": "11008320986",
+"likes": 2,
+"marque": "Sézane",
+"median": 70.0,
+"ph": "11008320986.jpg",
+"photo_url": "https://images1.vinted.net/t/05_001e4_JYhZAENxnyQECwhk12FN54xC/310x430/9f8f170d.webp?s=12c1f7d2258bfb725619fdef82f8cd121c040bfd",
+"prix": 600.0,
+"publie": 1795899573.7751148,
+"recherche": "Sézane",
+"semaine": "2026-48",
+"taille": "S",
+"titre": "Sézane Lederjacke, Marque: Sézane, État: Très bon état, Taille: S, 600.00 €, 630.70 €",
+"url": "https://www.vinted.fr/items/11008320986-sezane-lederjacke",
+"vendu": 1795900562.1832926
 },
 "9375584784": {
 "couleur": "Beige, Noir",
