@@ -25,6 +25,7 @@ Quechua | https://www.vinted.fr/catalog?brand_ids[]=525&status_ids[]=2&price_fro
 Pme Legend manteau | https://www.vinted.fr/catalog?catalog[]=1907&catalog[]=2051&brand_ids[]=359849&status_ids[]=2&price_from=60&currency=EUR&order=newest_first&marque=Pme Legend
 Zara manteau | https://www.vinted.fr/catalog?catalog[]=1907&catalog[]=2051&brand_ids[]=12&status_ids[]=2&price_from=55&currency=EUR&order=newest_first&marque=Zara
 H&M | https://www.vinted.fr/catalog?brand_ids[]=7&status_ids[]=2&price_from=55&currency=EUR&order=newest_first&marque=H%26M
+Weekday manteau | https://www.vinted.fr/catalog?catalog[]=1907&catalog[]=2051&brand_ids[]=48575&status_ids[]=2&price_from=65&currency=EUR&order=newest_first&marque=Weekday
 # Recherches « Découverte » : catégorie et prix, sans marque, pour repérer de nouvelles marques (section Découvertes de la page)
 Découverte manteaux femme | https://www.vinted.fr/catalog?catalog[]=1907&status_ids[]=2&price_from=60&currency=EUR&order=newest_first
 Découverte manteaux homme | https://www.vinted.fr/catalog?catalog[]=2051&status_ids[]=2&price_from=60&currency=EUR&order=newest_first
