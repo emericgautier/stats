@@ -1,5 +1,5 @@
 {
-"enregistre": 1796073885.346884,
+"enregistre": 1796087188.5789733,
 "ventes": {
 "10067905752": {
 "couleur": "Kaki",
@@ -10489,25 +10489,6 @@
 "url": "https://www.vinted.fr/items/11029873587-uniqlo-veste-harrington",
 "vendu": 1796044381.1676111
 },
-"11029912197": {
-"couleur": "Gris",
-"delai_h": 0.56,
-"etat": "Très bon état",
-"id": "11029912197",
-"likes": 1,
-"marque": "Suitsupply",
-"median": 85.0,
-"ph": "11029912197.jpg",
-"photo_url": "https://images1.vinted.net/t/02_0244d_AyuCfcsvV5njCJa4TMhD4qam/310x430/8c1f7b1d.webp?s=ede81182d8442c63423c96f674a8d690f0fcd327",
-"prix": 100.0,
-"publie": 1796031195.9178789,
-"recherche": "Découverte manteaux homme",
-"semaine": "2026-49",
-"taille": "M",
-"titre": "overcoat suitsupply 48 Dark Grey Pure Wool, Marque: Suitsupply, État: Très bon état, Taille: M, 100.00 €, 105.70 €",
-"url": "https://www.vinted.fr/items/11029912197-overcoat-suitsupply-48-dark-grey-pure-wool",
-"vendu": 1796033200.8384829
-},
 "11029923795": {
 "couleur": "Beige",
 "delai_h": 0.28,
@@ -11496,6 +11477,25 @@
 "url": "https://www.vinted.fr/items/11038590597-doudoune-zavetti-canada",
 "vendu": 1796072895.9134767
 },
+"11038660476": {
+"couleur": "Gris",
+"delai_h": 1.13,
+"etat": "Très bon état",
+"id": "11038660476",
+"likes": 173,
+"marque": "soeur",
+"median": 89.0,
+"ph": "11038660476.jpg",
+"photo_url": "https://images1.vinted.net/t/01_00dd9_SHt3oJYz2xu9d7tdcz24cqB2/310x430/52719144.webp?s=fac6856061d154a8b0a2eb36e41a648d3542606c",
+"prix": 135.0,
+"publie": 1796072895.9134767,
+"recherche": "Soeur",
+"semaine": "2026-49",
+"taille": "S",
+"titre": "Gilet Sœur, Marque: soeur, État: Très bon état, Taille: S, 135.00 €, 142.45 €",
+"url": "https://www.vinted.fr/items/11038660476-gilet-soeur",
+"vendu": 1796076975.917969
+},
 "11038705121": {
 "couleur": "Noir",
 "delai_h": 0.27,
@@ -11514,6 +11514,25 @@
 "titre": "Magnifique long manteau Zara noir 50% laine, Marque: Zara, État: Très bon état, Taille: M, 75.00 €, 79.45 €",
 "url": "https://www.vinted.fr/items/11038705121-magnifique-long-manteau-zara-noir-50-laine",
 "vendu": 1796073885.346884
+},
+"11039016221": {
+"couleur": "Noir",
+"delai_h": 0.29,
+"etat": "Très bon état",
+"id": "11039016221",
+"likes": 0,
+"marque": "coor",
+"median": 85.0,
+"ph": "11039016221.jpg",
+"photo_url": "https://images1.vinted.net/t/03_002e6_JeUAaSvQ3Nqcaa4ge8abCc2s/310x430/7f37d701.webp?s=5c751162e0f1d8ab14f119e16c5e28c525fcd8b1",
+"prix": 200.0,
+"publie": 1796073885.346884,
+"recherche": "Découverte manteaux homme",
+"semaine": "2026-49",
+"taille": "S",
+"titre": "Coor Belandi Cashmere-Blend Balmacaan coat, Marque: coor, État: Très bon état, Taille: S, 200.00 €, 210.70 €",
+"url": "https://www.vinted.fr/items/11039016221-coor-belandi-cashmere-blend-balmacaan-coat",
+"vendu": 1796074919.7494404
 },
 "9375584784": {
 "couleur": "Beige, Noir",
