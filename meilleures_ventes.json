@@ -1,5 +1,5 @@
 {
-"enregistre": 1796322954.5760205,
+"enregistre": 1796334179.9171865,
 "ventes": {
 "10067905752": {
 "couleur": "Kaki",
@@ -10508,25 +10508,6 @@
 "url": "https://www.vinted.fr/items/11030982707-veste-fourrure",
 "vendu": 1796039255.197503
 },
-"11031791917": {
-"couleur": "Noir",
-"delai_h": 0.28,
-"etat": "Très bon état",
-"id": "11031791917",
-"likes": 4,
-"marque": "Zavetti Canada",
-"median": 75.0,
-"ph": "11031791917.jpg",
-"photo_url": "https://images1.vinted.net/t/04_0041f_mzyJqMYsfqHq5ywC9VpZRJ5a/310x430/d2879a20.webp?s=d113f8f5cdb183133d1fc339be896174fab58770",
-"prix": 75.0,
-"publie": 1796042339.386094,
-"recherche": "Zavetti Canada",
-"semaine": "2026-49",
-"taille": "XS",
-"titre": "Giacca Zavetti Canada, Marque: Zavetti Canada, État: Très bon état, Taille: XS, 75.00 €, 79.45 €",
-"url": "https://www.vinted.fr/items/11031791917-giacca-zavetti-canada",
-"vendu": 1796043344.9812305
-},
 "11031855248": {
 "couleur": "Marron",
 "delai_h": 0.28,
@@ -12066,6 +12047,25 @@
 "url": "https://www.vinted.fr/items/11072634706-wollmantel-von-marco-polo-in-hellbraun-gr-40",
 "vendu": 1796321935.3001375
 },
+"11074241830": {
+"couleur": "Noir",
+"delai_h": 1.98,
+"etat": "Très bon état",
+"id": "11074241830",
+"likes": 31,
+"marque": "Save The Duck",
+"median": 105.0,
+"ph": "11074241830.jpg",
+"photo_url": "https://images1.vinted.net/t/06_008c0_V3TJ4LoBeNZnH7CGT7DxydJP/310x430/7acbbc73.webp?s=0f6f604e8a048d6c9f3271cd9fd8013c62e57f27",
+"prix": 120.0,
+"publie": 1796319878.5857584,
+"recherche": "Save the Duck doudoune",
+"semaine": "2026-49",
+"taille": "L",
+"titre": "Save the Duck Winterjacket Wilson, marque: Save The Duck, état: Très bon état, taille: L, 120.00 €, 126.70 €",
+"url": "https://www.vinted.fr/items/11074241830-save-the-duck-winterjacket-wilson",
+"vendu": 1796327019.1478407
+},
 "11074410450": {
 "couleur": "Noir",
 "delai_h": 0.28,
@@ -12104,24 +12104,43 @@
 "url": "https://www.vinted.fr/items/11074621379-manteau-soeur",
 "vendu": 1796321935.3001375
 },
-"11074690850": {
-"couleur": "Orange",
-"delai_h": 0.29,
+"11075753694": {
+"couleur": "Beige",
+"delai_h": 0.28,
 "etat": "Très bon état",
-"id": "11074690850",
-"likes": 0,
+"id": "11075753694",
+"likes": 1,
 "marque": "H&M",
-"median": 85.0,
-"ph": "11074690850.jpg",
-"photo_url": "https://images1.vinted.net/t/05_00705_XKa19VyVzBg42Z9vvhtrzMK9/310x430/5a31e823.webp?s=8828e76162a2270e0209cb38c974dc5b71b4f6be",
-"prix": 115.0,
-"publie": 1796320881.6682887,
+"median": 87.5,
+"ph": "11075753694.jpg",
+"photo_url": "https://images1.vinted.net/t/03_01f38_ZkuRFUGCDTeZ4waBtYf8cAa5/310x430/16294f78.webp?s=23103c07c04d85f84002bd6eb5b2af172490fe6b",
+"prix": 125.0,
+"publie": 1796326014.5512764,
 "recherche": "H&M",
 "semaine": "2026-49",
-"taille": "M",
-"titre": "Tee shirt floride, marque: H&M, état: Très bon état, taille: M, 115.00 €, 121.45 €",
-"url": "https://www.vinted.fr/items/11074690850-tee-shirt-floride",
-"vendu": 1796321935.3001375
+"taille": "L",
+"titre": "jasje, marque: H&M, état: Très bon état, taille: L, 125.00 €, 131.95 €",
+"url": "https://www.vinted.fr/items/11075753694-jasje",
+"vendu": 1796327019.1478407
+},
+"11076573835": {
+"couleur": "Noir",
+"delai_h": 0.28,
+"etat": "Très bon état",
+"id": "11076573835",
+"likes": 2,
+"marque": "Zavetti Canada",
+"median": 75.0,
+"ph": "11076573835.jpg",
+"photo_url": "https://images1.vinted.net/t/06_01163_EbozrTL74FyU2DFpvxJoxjfK/310x430/048d1bda.webp?s=86f9c7fa3d18d283372091dc7529344a4f2f71a3",
+"prix": 90.0,
+"publie": 1796330124.5087874,
+"recherche": "Zavetti Canada",
+"semaine": "2026-49",
+"taille": "S",
+"titre": "Veste Zavetti Canada, marque: Zavetti Canada, état: Très bon état, taille: S, 90.00 €, 95.20 €",
+"url": "https://www.vinted.fr/items/11076573835-veste-zavetti-canada",
+"vendu": 1796331117.0939248
 },
 "9375584784": {
 "couleur": "Beige, Noir",
