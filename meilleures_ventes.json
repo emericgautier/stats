@@ -1,5 +1,5 @@
 {
-"enregistre": 1796491734.950355,
+"enregistre": 1796502914.0595794,
 "ventes": {
 "10067905752": {
 "couleur": "Kaki",
@@ -10413,25 +10413,6 @@
 "url": "https://www.vinted.fr/items/11025525665-lot-de-vetements-monbaz",
 "vendu": 1795989238.8819175
 },
-"11029263289": {
-"couleur": "Marron",
-"delai_h": 0.27,
-"etat": "Très bon état",
-"id": "11029263289",
-"likes": 0,
-"marque": "Jaket",
-"median": 80.0,
-"ph": "11029263289.jpg",
-"photo_url": "https://images1.vinted.net/t/01_015de_EaKCMwAFyFehkofbNB2JEirA/310x430/5d264958.webp?s=c01231b8a29b752ccbbf90640acc71ac078c430e",
-"prix": 300.0,
-"publie": 1796026119.788548,
-"recherche": "Découverte manteaux femme",
-"semaine": "2026-49",
-"taille": "EU 38",
-"titre": "Jaket, État: Très bon état, Taille: EU 38, 300.00 €, 315.70 €",
-"url": "https://www.vinted.fr/items/11029263289-jaket",
-"vendu": 1796027109.420443
-},
 "11029873587": {
 "couleur": "Noir",
 "delai_h": 3.66,
@@ -10526,6 +10507,25 @@
 "titre": "VESTE fourrure, Marque: H&M, État: Très bon état, Taille: M, 120.00 €, 126.70 €",
 "url": "https://www.vinted.fr/items/11030982707-veste-fourrure",
 "vendu": 1796039255.197503
+},
+"11032249792": {
+"couleur": "Noir",
+"delai_h": 1.97,
+"etat": "Très bon état",
+"id": "11032249792",
+"likes": 1,
+"marque": "Quechua",
+"median": 70.0,
+"ph": "11032249792.jpg",
+"photo_url": "https://images1.vinted.net/t/06_010fe_DpxVm5vEbCNKF6yisWSoNrMu/310x430/844dbc3d.webp?s=6e12aa75a6168c9ace4a377092b789d1ec70a06c",
+"prix": 70.0,
+"publie": 1796044381.1676111,
+"recherche": "Quechua",
+"semaine": "2026-49",
+"taille": "XL",
+"titre": "Parka / Veste \"Grand froid\", Marque: Quechua, État: Très bon état, Taille: XL, 70.00 €, 74.20 €",
+"url": "https://www.vinted.fr/items/11032249792-parka-veste-grand-froid",
+"vendu": 1796051470.955435
 },
 "11032527854": {
 "couleur": "Kaki, Beige",
@@ -12369,6 +12369,25 @@
 "titre": "Fourrure, marque: Zara, état: Très bon état, taille: M, 250.00 €, 263.20 €",
 "url": "https://www.vinted.fr/items/11098497068-fourrure",
 "vendu": 1796491734.950355
+},
+"11099190369": {
+"couleur": "Marron",
+"delai_h": 0.27,
+"etat": "Très bon état",
+"id": "11099190369",
+"likes": 14,
+"marque": "Visone",
+"median": 80.0,
+"ph": "11099190369.jpg",
+"photo_url": "https://images1.vinted.net/t/01_01ec1_VrH2UKETP9t3aLZeBzWobq1k/310x430/50520aab.webp?s=90182f39961caaafcbf83d769fd9f51c59ebcba0",
+"prix": 329.0,
+"publie": 1796493785.2598436,
+"recherche": "Découverte manteaux femme",
+"semaine": "2026-49",
+"taille": "Taille unique",
+"titre": "Pelliccia demi buff bellissimo, marque: Visone, état: Très bon état, taille: Taille unique, 329.00 €, 346.15 €",
+"url": "https://www.vinted.fr/items/11099190369-pelliccia-demi-buff-bellissimo",
+"vendu": 1796494766.3603737
 },
 "9375584784": {
 "couleur": "Beige, Noir",
