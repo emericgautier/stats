@@ -1,5 +1,5 @@
 {
-"enregistre": 1796446566.7927103,
+"enregistre": 1796458333.704392,
 "ventes": {
 "10067905752": {
 "couleur": "Kaki",
@@ -10945,25 +10945,6 @@
 "url": "https://www.vinted.fr/items/11044172372-manteau-long-fausse-fourrure-zara",
 "vendu": 1796125170.533659
 },
-"11044398807": {
-"couleur": "Kaki, Vert",
-"delai_h": 0.28,
-"etat": "Très bon état",
-"id": "11044398807",
-"likes": 9,
-"marque": "Sézane",
-"median": 70.0,
-"ph": "11044398807.jpg",
-"photo_url": "https://images1.vinted.net/t/04_00bfb_DoGGz5sapbXk6jjfavzb9DwW/310x430/291c1cd9.webp?s=45931e75bcde4a1994cf7fa799cffb419652dd23",
-"prix": 120.0,
-"publie": 1796129194.171646,
-"recherche": "Sézane",
-"semaine": "2026-49",
-"taille": "EU 34",
-"titre": "Sezane Clyde Trench Coat, Marque: Sézane, État: Très bon état, Taille: EU 34, 120.00 €, 126.70 €",
-"url": "https://www.vinted.fr/items/11044398807-sezane-clyde-trench-coat",
-"vendu": 1796130200.7329912
-},
 "11044840719": {
 "couleur": "Vert foncé",
 "delai_h": 1.12,
@@ -11190,25 +11171,6 @@
 "taille": "S",
 "titre": "Arket Daunenmantel, Maxi Lang, schwarz S, Marque: ARKET, État: Très bon état, Taille: S, 100.00 €, 105.70 €",
 "url": "https://www.vinted.fr/items/11049961161-arket-daunenmantel-maxi-lang-schwarz-s",
-"vendu": 1796152651.9744976
-},
-"11049993365": {
-"couleur": "Beige",
-"delai_h": 0.28,
-"etat": "Très bon état",
-"id": "11049993365",
-"likes": 0,
-"marque": "Sézane",
-"median": 70.0,
-"ph": "11049993365.jpg",
-"photo_url": "https://images1.vinted.net/t/06_01743_qS7sktox1cuDsmraHXpPdEsG/310x430/4b7a1c44.webp?s=01af4b9265553e63e5b33d6a9edf2f29a64cf47b",
-"prix": 125.0,
-"publie": 1796151634.8183222,
-"recherche": "Sézane",
-"semaine": "2026-49",
-"taille": "S",
-"titre": "Gabardina Clyde, Marque: Sézane, État: Très bon état, Taille: S, 125.00 €, 131.95 €",
-"url": "https://www.vinted.fr/items/11049993365-gabardina-clyde",
 "vendu": 1796152651.9744976
 },
 "11050546711": {
@@ -12331,6 +12293,44 @@
 "titre": "Warm Winter Coat in Mahogany Color, Size S / M, marque: Saga, état: Très bon état, taille: S, 390.00 €, 410.20 €",
 "url": "https://www.vinted.fr/items/11088718801-warm-winter-coat-in-mahogany-color-size-s-m",
 "vendu": 1796419338.4531107
+},
+"11091675435": {
+"couleur": "Bleu clair",
+"delai_h": 0.27,
+"etat": "Très bon état",
+"id": "11091675435",
+"likes": 9,
+"marque": "Sézane",
+"median": 70.0,
+"ph": "11091675435.jpg",
+"photo_url": "https://images1.vinted.net/t/06_018f4_5wCa8QR893okNsTZMXLPfJA7/310x430/84d438ee.webp?s=fed52513d5aaaa61ec2dbb162220cc4634dca11a",
+"prix": 89.0,
+"publie": 1796455336.9234908,
+"recherche": "Sézane",
+"semaine": "2026-49",
+"taille": "S",
+"titre": "Sézane Johnny trui S – Lichtblauw gemêleerd – Alpaca & Merinowol – Half Zip, marque: Sézane, état: Très bon état, taille: S, 89.00 €, 94.15 €",
+"url": "https://www.vinted.fr/items/11091675435-sezane-johnny-trui-s-lichtblauw-gemeleerd-alpaca-merinowol-half-zip",
+"vendu": 1796456319.496217
+},
+"11091700641": {
+"couleur": "Marron",
+"delai_h": 0.27,
+"etat": "Très bon état",
+"id": "11091700641",
+"likes": 1,
+"marque": "Sézane",
+"median": 70.0,
+"ph": "11091700641.jpg",
+"photo_url": "https://images1.vinted.net/t/04_011ea_UdfXCp9WWNHTs8B16GoXayKr/310x430/6df1b8d6.webp?s=917a40d5de149eea5b6016515df1728d60cb7509",
+"prix": 88.0,
+"publie": 1796455336.9234908,
+"recherche": "Sézane",
+"semaine": "2026-49",
+"taille": "M",
+"titre": "Sezane Clyde trench coat, marque: Sézane, état: Très bon état, taille: M, 88.00 €, 93.10 €",
+"url": "https://www.vinted.fr/items/11091700641-sezane-clyde-trench-coat",
+"vendu": 1796456319.496217
 },
 "9375584784": {
 "couleur": "Beige, Noir",
