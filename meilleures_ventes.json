@@ -1,5 +1,5 @@
 {
-"enregistre": 1796573152.6193385,
+"enregistre": 1796584424.946232,
 "ventes": {
 "10067905752": {
 "couleur": "Kaki",
@@ -10451,25 +10451,6 @@
 "url": "https://www.vinted.fr/items/11029873587-uniqlo-veste-harrington",
 "vendu": 1796044381.1676111
 },
-"11029923795": {
-"couleur": "Beige",
-"delai_h": 0.28,
-"etat": "Très bon état",
-"id": "11029923795",
-"likes": 4,
-"marque": "COS",
-"median": 84.0,
-"ph": "11029923795.jpg",
-"photo_url": "https://images1.vinted.net/t/06_00bc7_FNAFmxafcJzF1Yt8GDFPMRCb/310x430/332931e5.webp?s=047d1ce878423e8fa2ee6ffb01907598647ae193",
-"prix": 160.0,
-"publie": 1796032204.4865725,
-"recherche": "COS",
-"semaine": "2026-49",
-"taille": "XS",
-"titre": "Cos Kaschmir Pullover, Marque: COS, État: Très bon état, Taille: XS, 160.00 €, 168.70 €",
-"url": "https://www.vinted.fr/items/11029923795-cos-kaschmir-pullover",
-"vendu": 1796033200.8384829
-},
 "11030272674": {
 "couleur": "Vert foncé",
 "delai_h": 0.28,
@@ -10944,25 +10925,6 @@
 "titre": "Virale H&M premium Daunenjacke pufferjacke Winterjacke schwarz L, Marque: H&M, État: Très bon état, Taille: L, 110.00 €, 116.20 €",
 "url": "https://www.vinted.fr/items/11045273186-virale-hm-premium-daunenjacke-pufferjacke-winterjacke-schwarz-l",
 "vendu": 1796132205.742577
-},
-"11046662126": {
-"couleur": "Noir",
-"delai_h": 2.28,
-"etat": "Très bon état",
-"id": "11046662126",
-"likes": 17,
-"marque": "Uniqlo",
-"median": 49.995000000000005,
-"ph": "11046662126.jpg",
-"photo_url": "https://images1.vinted.net/t/04_00079_qJqgbZuwqgsELjN5cFJwHGPq/310x430/9fb7899a.webp?s=33dffb3d269b09a40c5d239897314760e10262b7",
-"prix": 50.0,
-"publie": 1796137346.4734986,
-"recherche": "Uniqlo coupe-vent",
-"semaine": "2026-49",
-"taille": "M",
-"titre": "Doudoune noire Uniqlo à capuche - Taille M, Marque: Uniqlo, État: Très bon état, Taille: M, 50.00 €, 53.20 €",
-"url": "https://www.vinted.fr/items/11046662126-doudoune-noire-uniqlo-a-capuche-taille-m",
-"vendu": 1796145537.803949
 },
 "11047573960": {
 "couleur": "Noir, Marron",
@@ -12407,6 +12369,44 @@
 "titre": "Sport, marque: Quechua, état: Très bon état, 80.00 €, 84.70 €",
 "url": "https://www.vinted.fr/items/11111270241-sport",
 "vendu": 1796573152.6193385
+},
+"11111524791": {
+"couleur": "Noir",
+"delai_h": 1.13,
+"etat": "Très bon état",
+"id": "11111524791",
+"likes": 6,
+"marque": "Uniqlo",
+"median": 49.995000000000005,
+"ph": "11111524791.jpg",
+"photo_url": "https://images1.vinted.net/t/06_00377_Mr9zoTbLQTdLc5oPobndDwBy/310x430/c07777c9.webp?s=d10d96af6796de44bbe88f9fa7792c0e6287f2d7",
+"prix": 50.0,
+"publie": 1796572156.4674253,
+"recherche": "Uniqlo coupe-vent",
+"semaine": "2026-49",
+"taille": "M",
+"titre": "Veste Uniqlo, marque: Uniqlo, état: Très bon état, taille: M, 50.00 €, 53.20 €",
+"url": "https://www.vinted.fr/items/11111524791-veste-uniqlo",
+"vendu": 1796576230.672901
+},
+"11113734535": {
+"couleur": "Noir",
+"delai_h": 0.27,
+"etat": "Très bon état",
+"id": "11113734535",
+"likes": 11,
+"marque": "COS",
+"median": 83.7,
+"ph": "11113734535.jpg",
+"photo_url": "https://images1.vinted.net/t/03_01251_68QfyeCcBJCwxZtzykDLdh2s/310x430/5e92f526.webp?s=2fcd1e29c6419d433c5a0e9e05558f34ae3369d8",
+"prix": 99.0,
+"publie": 1796580320.5801218,
+"recherche": "COS",
+"semaine": "2026-49",
+"taille": "XS",
+"titre": "Cos Woll Mantel, marque: COS, état: Très bon état, taille: XS, 99.00 €, 104.65 €",
+"url": "https://www.vinted.fr/items/11113734535-cos-woll-mantel",
+"vendu": 1796581298.7126062
 },
 "9375584784": {
 "couleur": "Beige, Noir",
