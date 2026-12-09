@@ -1025,6 +1025,17 @@ img[data-u]{cursor:zoom-in}.vue{position:fixed;inset:0;z-index:10;background:rgb
 
 # Garde la page telle qu'on l'a laissée (menu marque, sections ouvertes, défilement, photo ouverte)
 # quand on revient de Vinted ou qu'elle se recharge toute seule.
+# Découvertes : tri et filtre par marque (choix gardés sur l'appareil)
+BARRE_DECOUVERTES = """<div class="filtres"><select id="dtri" aria-label="Trier les découvertes"><option value="o">Nouvelles marques d'abord</option><option value="m">Marque (A → Z)</option><option value="n">Plus vendues</option><option value="p">Prix médian le plus haut</option><option value="a">Achat max le plus haut</option></select><select id="dmq" aria-label="Marque"><option value="">Toutes les marques</option></select></div>
+<script>(function(){var g=document.getElementById('dgrid'),t=document.getElementById('dtri'),f=document.getElementById('dmq'),K='decouvertes_tri';
+if(!g||!t||!f)return;var C=[].slice.call(g.querySelectorAll('.dc'));
+C.slice().sort(function(a,b){return a.dataset.m.localeCompare(b.dataset.m,'fr',{sensitivity:'base'})}).forEach(function(c){var o=document.createElement('option');o.value=o.textContent=c.dataset.m;f.appendChild(o)});
+function cle(c,k){return k==='m'?0:-(+c.dataset[k])}
+function appliquer(){var k=t.value;C.slice().sort(function(a,b){return (k==='m'?a.dataset.m.localeCompare(b.dataset.m,'fr',{sensitivity:'base'}):k==='o'?0:cle(a,k)-cle(b,k))||(+a.dataset.o)-(+b.dataset.o)}).forEach(function(c){g.appendChild(c)});
+C.forEach(function(c){c.hidden=!!f.value&&c.dataset.m!==f.value});try{localStorage.setItem(K,JSON.stringify({t:t.value,f:f.value}))}catch(e){}}
+try{var s=JSON.parse(localStorage.getItem(K)||'{}');if(s.t)t.value=s.t;if(s.f&&[].some.call(f.options,function(o){return o.value===s.f}))f.value=s.f}catch(e){}
+if(!t.value)t.value='o';t.onchange=f.onchange=appliquer;appliquer()})();</script>"""
+
 SCRIPT_ETAT = """<script>(function(){var K='page_etat',c=document.getElementById('f'),v=document.getElementById('vue'),pret=false;
 try{history.scrollRestoration='manual'}catch(e){}
 function base(o){return o?o.textContent.replace(/\\s*\\(\\d+\\)$/,''):''}
@@ -1142,7 +1153,7 @@ def ecrire_rapport(etat):
     def lien_vinted(texte):
         return f"{vinted}/catalog?" + urlencode({"search_text": texte, "status_ids[]": "2", "order": "newest_first"})
 
-    for d in decouvertes(etat, t0):
+    for i_d, d in enumerate(decouvertes(etat, t0)):
         achat = f"achat max ≤ {fmt_prix(round(d['achat']))}"
         photos = "".join(
             f'<a href="{html.escape(a["url"])}" target="_blank" rel="noopener"><img loading="lazy" referrerpolicy="no-referrer" alt=""'
@@ -1156,7 +1167,8 @@ def ecrire_rapport(etat):
         infos = " · ".join(x for x in (f"méd. {fmt_prix(d['median'])}", f"{d['vendus']} vendue{'s' if d['vendus'] > 1 else ''} ({d['v24']} &lt; 24 h)",
                                         html.escape(d["type"] or ""), html.escape(", ".join(r.replace("manteaux ", "") for r in d["recherches"]))) if x)
         (lignes_r if d["statut"] == "risque" else lignes_d).append(
-            f'<article class="dc"><div class="vig dph">{photos}</div><div class="dtx"><p class="dt"><span class="st st-{d["statut"]}">{etiquettes[d["statut"]]}</span>'
+            f'<article class="dc" data-m="{html.escape(d["marque"])}" data-o="{i_d}" data-n="{d["vendus"]}" data-p="{d["median"]:g}" data-a="{round(d["achat"])}">'
+            f'<div class="vig dph">{photos}</div><div class="dtx"><p class="dt"><span class="st st-{d["statut"]}">{etiquettes[d["statut"]]}</span>'
             f' <a href="{html.escape(lien_vinted(d["marque"]))}" target="_blank" rel="noopener">{html.escape(d["marque"])} ↗</a>'
             f' <b class="achat">≤ {fmt_prix(round(d["achat"]))}</b></p><p class="di">{infos}</p>{f"<ul>{mod}</ul>" if mod else ""}</div></article>')
     nouvelles = sum(1 for l in lignes_d if "st-nouvelle" in l)
@@ -1165,7 +1177,7 @@ def ecrire_rapport(etat):
     section_decouvertes = (
         f"""<section id="decouvertes"><details class="repli"><summary><h2>Découvertes ({nouvelles} nouvelle{'s' if nouvelles > 1 else ''})</h2></summary>"""
         f"""<p class="sub">Touche une photo pour les faire défiler toutes, marque par marque (glisser, ‹ › ou ▶ Auto). Prix médian vendu, ventes en moins de 24 h et achat max par marque puis par modèle.</p>"""
-        f"""<div class="dgrid">{''.join(lignes_d) or f'<p class="sub">Pas encore de marque vendue au moins {DECOUVERTE_MIN_VENTES} fois dans les recherches « {DECOUVERTE} » sur {CLASSEMENT_J} jours.</p>'}</div>{bloc_r}"""
+        f"""{BARRE_DECOUVERTES if len(lignes_d) > 1 else ''}<div class="dgrid" id="dgrid">{''.join(lignes_d) or f'<p class="sub">Pas encore de marque vendue au moins {DECOUVERTE_MIN_VENTES} fois dans les recherches « {DECOUVERTE} » sur {CLASSEMENT_J} jours.</p>'}</div>{bloc_r}"""
         f"""<p class="sub">Ventes des recherches « {DECOUVERTE} » (catégorie et prix, sans marque) sur les {CLASSEMENT_J} derniers jours, regroupées par marque. Les marques que tu ne suis pas encore sont en tête ;"""
         f""" une notification arrive quand l'une d'elles atteint {DECOUVERTE_ALERTE} ventes. Ces recherches sont vérifiées par roulement ({MAX_VERIFS_DECOUVERTE} annonces par passage) : les chiffres sont des minimums."""
         f""" Le nom de la marque ouvre Vinted en très bon état ; valide ensuite avec Kops ou un export Souk avant de l'ajouter au suivi.</p></details></section>""")
