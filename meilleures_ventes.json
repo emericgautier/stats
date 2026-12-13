@@ -1,5 +1,5 @@
 {
-"enregistre": 1797146725.9200778,
+"enregistre": 1797157750.867747,
 "ventes": {
 "10067905752": {
 "couleur": "Kaki",
@@ -13111,25 +13111,6 @@
 "url": "https://www.vinted.fr/items/11142950913-parka-manteau-bellerose-kaki-leopard-xs",
 "vendu": 1796762550.3755345
 },
-"11143061195": {
-"couleur": "Violet",
-"delai_h": 0.29,
-"etat": "Très bon état",
-"id": "11143061195",
-"likes": 1,
-"marque": "Ba&sh",
-"median": 79.0,
-"ph": "11143061195.jpg",
-"photo_url": "https://images1.vinted.net/t/06_01f09_9r5TJUcBEZHiRdzjqbUSKx1P/310x430/45e17615.webp?s=4d6ab27c4e90250bdece0359c02af3385e7c0e9a",
-"prix": 130.0,
-"publie": 1796762550.3755345,
-"recherche": "Ba&sh",
-"semaine": "2026-50",
-"taille": "S",
-"titre": "Manteau Ba&sh violet T1, marque: Ba&sh, état: Très bon état, taille: S, 130.00 €, 137.20 €",
-"url": "https://www.vinted.fr/items/11143061195-manteau-bash-violet-t1",
-"vendu": 1796763590.211198
-},
 "11146601750": {
 "couleur": "Noir",
 "delai_h": 0.27,
@@ -14478,6 +14459,25 @@
 "titre": "ARKET Daunen Steppjacke, marque: ARKET, état: Très bon état, taille: L, 110.00 €, 116.20 €",
 "url": "https://www.vinted.fr/items/11185615982-arket-daunen-steppjacke",
 "vendu": 1797086577.091146
+},
+"11186280039": {
+"couleur": "Noir",
+"delai_h": 0.27,
+"etat": "Très bon état",
+"id": "11186280039",
+"likes": 1,
+"marque": "Ba&sh",
+"median": 75.0,
+"ph": "11186280039.jpg",
+"photo_url": "https://images1.vinted.net/t/04_0232e_LYGSDuGv1FYjTeSrb1n7U9x8/310x430/35f58115.webp?s=672562bb9047391bab8b1c5133d9f4e28958a5c3",
+"prix": 75.0,
+"publie": 1797084598.220956,
+"recherche": "Ba&sh",
+"semaine": "2026-50",
+"taille": "S",
+"titre": "Manteau laine Ba&sh, marque: Ba&sh, état: Très bon état, taille: S, 75.00 €, 79.45 €",
+"url": "https://www.vinted.fr/items/11186280039-manteau-laine-bash",
+"vendu": 1797085575.6739507
 },
 "11186362165": {
 "couleur": "Noir",
