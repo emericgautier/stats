@@ -20,7 +20,7 @@ permissions:
   actions: write
 
 concurrency:
-  group: suivi
+  group: suivi${{ github.event.inputs.mode == 'test' && '-test' || '' }}
   cancel-in-progress: false
 
 jobs:
