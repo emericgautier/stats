@@ -34,7 +34,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: pip install requests beautifulsoup4 pillow
+      - run: pip install requests curl_cffi beautifulsoup4 pillow
 
       # Mémoire d'avant le retrait des recherches Ba&sh/Sézane en double (#16), pour en remettre les ventes
       - name: Mémoire ancienne (lecture)
