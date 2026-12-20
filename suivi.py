@@ -84,8 +84,15 @@ UA = [
     "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15",
 ]
 
-session = requests.Session()
-session.headers.update({"User-Agent": random.choice(UA), "Accept-Language": "fr-FR,fr;q=0.9"})
+# Vinted refuse les requêtes « python » depuis le 18/12 : on se présente comme un vrai Chrome
+# (même empreinte réseau), avec requests en secours si curl_cffi manque.
+try:
+    from curl_cffi import requests as navigateur
+    session = navigateur.Session(impersonate="chrome")
+    session.headers.update({"Accept-Language": "fr-FR,fr;q=0.9"})
+except ImportError:
+    session = requests.Session()
+    session.headers.update({"User-Agent": random.choice(UA), "Accept-Language": "fr-FR,fr;q=0.9"})
 
 
 def maintenant():
@@ -917,7 +924,7 @@ def passage():
             a["verifie"] = t0
             if infos.get("couleur"):
                 a["couleur"] = infos["couleur"]
-        except requests.RequestException as e:
+        except Exception as e:
             log(f"   {a['id']} : {e}")
             s = None
         if s == "vendu":
